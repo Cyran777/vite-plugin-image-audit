@@ -1,0 +1,60 @@
+{
+  "name": "vite-plugin-image-audit",
+  "version": "1.0.0",
+  "description": "A Vite plugin to find and remove unused images in your project with visual HTML report.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Cyran <790707712@qq.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Cyran777/vite-plugin-image-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Cyran777/vite-plugin-image-audit/issues"
+  },
+  "homepage": "https://github.com/Cyran777/vite-plugin-image-audit#readme",
+  "keywords": [
+    "vite",
+    "vite-plugin",
+    "unused-images",
+    "image-audit",
+    "image-cleaner",
+    "assets",
+    "vue",
+    "react",
+    "image-optimizer",
+    "bundle-size"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "image-audit": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "vite": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
